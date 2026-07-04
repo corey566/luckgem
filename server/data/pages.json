@@ -1,0 +1,41 @@
+[
+  {
+    "id": "about",
+    "title": "Our Story",
+    "slug": "about",
+    "hero": "A private Sri Lankan gem world, built around clarity and craft.",
+    "body": [
+      "LuckGem Boutique connects three parts of the gemstone story that are often separated: learning where stones come from, choosing them with useful technical information, and creating jewellery around the exact stone and wearer.",
+      "The studio is consultation-led. Catalogue designs are directions rather than fixed moulds, and sourcing profiles are used to define colour, shape, treatment and documentation before a purchase is made.",
+      "Private gem journeys are designed as educational travel experiences. Mine access, workshop visits and viewing appointments depend on local conditions and are confirmed before each journey. Purchasing a gemstone is never required."
+    ],
+    "image": "https://images.pexels.com/photos/6263066/pexels-photo-6263066.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "published": true
+  },
+  {
+    "id": "craft",
+    "title": "Our Craft & Provenance",
+    "slug": "craft",
+    "hero": "From source information to final setting, every important decision should be visible.",
+    "body": [
+      "A gemstone brief records species, variety, carat range, dimensions, colour direction, treatment preference, origin preference and certificate expectations.",
+      "The jewellery design begins only after the exact stone is measured. Setting height, claw position, metal thickness, accent layout and comfort are developed around the chosen gem.",
+      "Before delivery, the piece is checked for stone security, finish, dimensions and agreed documentation. Export, insurance and delivery requirements are confirmed separately for each destination."
+    ],
+    "image": "https://images.pexels.com/photos/6263112/pexels-photo-6263112.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "published": true
+  },
+  {
+    "id": "aftercare",
+    "title": "Aftercare",
+    "slug": "aftercare",
+    "hero": "A finished piece should be supported long after delivery.",
+    "body": [
+      "Care instructions depend on the gemstone, treatment and setting. General guidance includes avoiding impact, chemicals and unsuitable ultrasonic or steam cleaning.",
+      "Claws, bezels, pavé, chains and clasps should be inspected periodically. Resizing feasibility depends on the design, metal and stone layout.",
+      "Warranty, resizing and return terms are editable in the content studio and should be reviewed by the client before launch."
+    ],
+    "image": "https://images.pexels.com/photos/7541808/pexels-photo-7541808.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "published": true
+  }
+]
