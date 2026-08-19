@@ -1,0 +1,149 @@
+[
+  {
+    "id": "diamond-kingdom",
+    "name": "Diamond Kingdom",
+    "baseUrl": "https://diamondkingdom.codevertexelite.com",
+    "enabled": true,
+    "privateResearchEnabled": true,
+    "authorized": false,
+    "productPathHints": [
+      "/products/"
+    ],
+    "researchFocus": "Configurable jewellery catalogue, made-to-order versus available-now pricing, gemstone/metal/shape/setting options, enquiry and quotation journey."
+  },
+  {
+    "id": "raja",
+    "name": "Raja Jewellers",
+    "baseUrl": "https://www.rajajewellers.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Product specifications, custom-order pathway, virtual appointments and ring categories.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "vogue",
+    "name": "Vogue Jewellers",
+    "baseUrl": "https://www.voguejewellers.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Deep category navigation, sapphire rings, diamond details, metal and stone weights.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "tiesh",
+    "name": "Tiesh",
+    "baseUrl": "https://tiesh.lk",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Ceylon sapphire positioning, gemstone education, contemporary jewellery and consultations.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "careems",
+    "name": "Careems",
+    "baseUrl": "https://www.careems.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Bespoke process, high jewellery, bridal and inquiry-led luxury presentation.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "lihiniya",
+    "name": "Lihiniya Gems",
+    "baseUrl": "https://www.lihiniyagems.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Natural gemstone details, certification, treatment, carat and handmade jewellery.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "sifani",
+    "name": "Sifani",
+    "baseUrl": "https://www.sifani.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Colour-led collections, tropical design storytelling and 18K gemstone jewellery.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "swarnamahal",
+    "name": "Swarnamahal",
+    "baseUrl": "https://www.swarnamahal.lk",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Gold weight, karatage, product codes and conventional catalogue structure.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "mallika",
+    "name": "Mallika Hemachandra",
+    "baseUrl": "https://mallikahemachandra.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Gold and rose-gold categories, designer rings and local retail information.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "hemachandra",
+    "name": "Hemachandra",
+    "baseUrl": "https://www.hemachandras.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Artisan gold and silver jewellery set with Sri Lankan coloured gemstones.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "cjs",
+    "name": "Colombo Jewellery Stores",
+    "baseUrl": "https://www.cjs.lk",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Luxury editorial presentation, collections and gemstone brand storytelling.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "nishgems",
+    "name": "NishGems",
+    "baseUrl": "https://www.nishgems.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Loose-gem catalogue structure, carat, shape, treatment, availability and USD listings.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "wijaya",
+    "name": "Wijaya Gems",
+    "baseUrl": "https://wijayagems.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Gemstone taxonomy, loose-gem products, weights and colour categories.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "prestige",
+    "name": "Prestige Gems",
+    "baseUrl": "https://prestigegemsstore.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Sapphire product naming, stone shape, carat and made-to-order jewellery.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "ceylon-artisans",
+    "name": "Ceylon Artisans",
+    "baseUrl": "https://ceylonartisans.com",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Modern direct-to-consumer consultation, occasion navigation and customer service flows.",
+    "privateResearchEnabled": true
+  },
+  {
+    "id": "sapphire-trails",
+    "name": "Sapphire Trails",
+    "baseUrl": "https://sapphiretrails.lk",
+    "enabled": true,
+    "authorized": false,
+    "researchFocus": "Ratnapura tour structure, safety, mine access, workshops and private booking.",
+    "privateResearchEnabled": true
+  }
+]

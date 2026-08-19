@@ -1,0 +1,253 @@
+[
+  {
+    "id": "ratnapura-essentials",
+    "title": "Ratnapura Gem Essentials",
+    "image": "https://images.pexels.com/photos/6263066/pexels-photo-6263066.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Half day · 4–5 hours",
+    "pickup": "Ratnapura area",
+    "group": "1–6 guests",
+    "usd": 95,
+    "lkr": 30875,
+    "tag": "First look",
+    "summary": "A compact introduction to Sri Lanka’s gem culture, traditional recovery methods, lapidary craft and basic gemstone evaluation.",
+    "highlights": [
+      "Private welcome and gem-history briefing",
+      "Mine-area or authorised demonstration-site visit",
+      "Traditional gravel-washing demonstration",
+      "Lapidary workshop and faceting explanation",
+      "Introductory gemstone identification session"
+    ],
+    "included": [
+      "Private local transport within Ratnapura",
+      "English-speaking specialist host",
+      "Water and light refreshments",
+      "Digital itinerary summary"
+    ],
+    "excluded": [
+      "Hotel pickup outside Ratnapura",
+      "Gemstone purchases",
+      "Laboratory reports",
+      "Jewellery production"
+    ],
+    "notes": "Mine access is subject to weather, active operations and safety conditions. Gemstone purchases are optional.",
+    "published": true,
+    "featured": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "city-of-gems-day",
+    "title": "City of Gems Private Day",
+    "image": "https://images.pexels.com/photos/7167017/pexels-photo-7167017.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Full day · 9–11 hours",
+    "pickup": "Colombo, Negombo or Bentota",
+    "group": "1–4 guests",
+    "usd": 185,
+    "lkr": 60125,
+    "tag": "Most requested",
+    "summary": "A private day connecting Ratnapura’s mine culture, gem-market context, cutting craft and a relaxed, no-pressure gemstone education session.",
+    "highlights": [
+      "Early private pickup",
+      "Ratnapura orientation and local breakfast stop",
+      "Mine or mining-site visit subject to access",
+      "Gem-market interpretation with a specialist",
+      "Cutting and polishing workshop",
+      "Private stone-viewing appointment by request"
+    ],
+    "included": [
+      "Air-conditioned private vehicle",
+      "English-speaking host",
+      "Breakfast or refreshments",
+      "Lunch",
+      "Hotel return"
+    ],
+    "excluded": [
+      "Gemstone or jewellery purchases",
+      "Independent laboratory fees",
+      "Personal travel insurance"
+    ],
+    "notes": "The displayed amount is an editable planning estimate. Final price depends on pickup point, group size, vehicle and access arrangements.",
+    "published": true,
+    "featured": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "mine-to-masterpiece",
+    "title": "Mine to Masterpiece",
+    "image": "https://images.pexels.com/photos/6263112/pexels-photo-6263112.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Full day · 10–12 hours",
+    "pickup": "Colombo or south coast",
+    "group": "1–4 guests",
+    "usd": 260,
+    "lkr": 84500,
+    "tag": "Craft focus",
+    "summary": "A workshop-led journey following the decisions that take a gemstone from rough material to a wearable design.",
+    "highlights": [
+      "Mine-area visit",
+      "Rough-stone sorting and yield discussion",
+      "Faceting and polishing demonstration",
+      "Gemstone photography under different light",
+      "Private design brief and sketch conversation"
+    ],
+    "included": [
+      "Private transport",
+      "Specialist guide",
+      "Lunch and refreshments",
+      "Post-journey design brief PDF",
+      "One follow-up remote consultation"
+    ],
+    "excluded": [
+      "Selected gemstone",
+      "CAD production",
+      "Laboratory report",
+      "Finished jewellery"
+    ],
+    "notes": "A finished piece is quoted separately after gemstone, metal and design approval.",
+    "published": true,
+    "featured": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "couples-sapphire-story",
+    "title": "Couple’s Sapphire Story",
+    "image": "https://images.pexels.com/photos/6262834/pexels-photo-6262834.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Full day · 9–10 hours",
+    "pickup": "Colombo, Bentota or Galle",
+    "group": "2 guests",
+    "usd": 295,
+    "lkr": 95875,
+    "tag": "For couples",
+    "summary": "A private experience for couples considering an engagement ring, anniversary piece or shared gemstone story.",
+    "highlights": [
+      "Private transfer and consultation",
+      "Colour and gemstone preference session",
+      "Mine or workshop visit",
+      "Pair of design directions prepared after the tour",
+      "Optional private gemstone viewing",
+      "Celebratory lunch or afternoon tea"
+    ],
+    "included": [
+      "Private vehicle",
+      "Specialist host",
+      "Meal and refreshments",
+      "Couple design brief",
+      "Follow-up video consultation"
+    ],
+    "excluded": [
+      "Gemstone purchase",
+      "Jewellery manufacturing",
+      "Professional photography unless added"
+    ],
+    "notes": "Purchasing is optional. The itinerary can be adapted for a proposal, anniversary or honeymoon.",
+    "published": true,
+    "featured": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "collector-deep-dive",
+    "title": "Collector’s Deep Dive",
+    "image": "https://images.pexels.com/photos/12343426/pexels-photo-12343426.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Two days · 1 night",
+    "pickup": "Colombo or airport area",
+    "group": "1–3 guests",
+    "usd": 690,
+    "lkr": 224250,
+    "tag": "Advanced",
+    "summary": "A slower technical itinerary for collectors who want more time with phenomena stones, treatment disclosure, reports and market context.",
+    "highlights": [
+      "Day-one geology, mine and market context",
+      "Private lapidary and grading session",
+      "Star sapphire and cat’s-eye evaluation",
+      "Laboratory-report reading workshop",
+      "Day-two dealer appointments based on the collecting brief",
+      "Secure documentation review"
+    ],
+    "included": [
+      "Private transport for two days",
+      "One-night boutique accommodation",
+      "Breakfasts and lunches",
+      "Specialist host",
+      "Written collecting brief"
+    ],
+    "excluded": [
+      "Gemstone purchases",
+      "Laboratory testing fees",
+      "Dinner and personal expenses"
+    ],
+    "notes": "Appointments depend on specialist and dealer availability. Source records remain private.",
+    "published": true,
+    "featured": false,
+    "sortOrder": 5
+  },
+  {
+    "id": "ratnapura-sinharaja",
+    "title": "Gems & Rainforest Escape",
+    "image": "https://images.pexels.com/photos/11496553/pexels-photo-11496553.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Two days · 1 night",
+    "pickup": "Colombo, Galle or south coast",
+    "group": "1–4 guests",
+    "usd": 520,
+    "lkr": 169000,
+    "tag": "Culture + nature",
+    "summary": "Combine Ratnapura’s gemstone story with a guided rainforest experience and a more relaxed overnight pace.",
+    "highlights": [
+      "Ratnapura mine and lapidary programme",
+      "Local lunch and gem-history interpretation",
+      "Boutique overnight stay",
+      "Early guided rainforest or nature walk",
+      "Optional design consultation before return"
+    ],
+    "included": [
+      "Private transport",
+      "One-night accommodation",
+      "Breakfast and selected meals",
+      "Gem specialist and nature guide",
+      "Water and entry fees listed in final itinerary"
+    ],
+    "excluded": [
+      "Gemstone purchases",
+      "Jewellery production",
+      "Premium room upgrades"
+    ],
+    "notes": "Nature activities are adjusted for weather, fitness level and access conditions.",
+    "published": true,
+    "featured": false,
+    "sortOrder": 6
+  },
+  {
+    "id": "luxury-sapphire-atelier",
+    "title": "Luxury Sapphire Atelier Journey",
+    "image": "https://images.pexels.com/photos/6263069/pexels-photo-6263069.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "duration": "Three days · 2 nights",
+    "pickup": "Airport, Colombo or selected resort",
+    "group": "1–4 guests",
+    "usd": 1450,
+    "lkr": 471250,
+    "tag": "Private luxury",
+    "summary": "A premium private itinerary combining specialist access, design development, boutique accommodation and flexible cultural experiences.",
+    "highlights": [
+      "Chauffeur-driven private programme",
+      "Ratnapura gem-region day",
+      "Private gemstone education and viewing appointments",
+      "Design workshop with two CAD-ready directions",
+      "Boutique or luxury accommodation",
+      "Optional tea, cuisine or cultural extension"
+    ],
+    "included": [
+      "Private vehicle and chauffeur",
+      "Two nights selected accommodation",
+      "Breakfasts and selected meals",
+      "Specialist host",
+      "Design brief and remote follow-up"
+    ],
+    "excluded": [
+      "International flights",
+      "Gemstones and finished jewellery",
+      "Independent laboratory charges",
+      "Travel insurance"
+    ],
+    "notes": "This is an indicative starting price. Accommodation level, pickup point and private access determine the final quotation.",
+    "published": true,
+    "featured": false,
+    "sortOrder": 7
+  }
+]

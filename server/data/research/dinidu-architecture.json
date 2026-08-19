@@ -1,0 +1,27 @@
+{
+  "source": "https://dinidu.com/",
+  "use": "information-architecture-and-customer-journey-research-only",
+  "publicCopyImported": false,
+  "patterns": [
+    "category-first jewellery discovery",
+    "engagement ring editorial feature",
+    "wedding jewellery editorial feature",
+    "customisation call-to-action",
+    "gifts by recipient, occasion and budget",
+    "customer proof and testimonials",
+    "brand story and boutique context",
+    "services and education links",
+    "journal previews across commerce pages",
+    "traditional multi-column commerce footer"
+  ],
+  "luckgemAdaptation": [
+    "Jewellery category navigator",
+    "Engagement and wedding editorial blocks",
+    "Product-led customisation handoff",
+    "Occasion-based gifting navigation",
+    "4Cs + 3 and certification education",
+    "Sri Lankan gemstone sourcing context",
+    "LuckGem journal and buyer guides",
+    "Compact independent laboratory footer strip"
+  ]
+}

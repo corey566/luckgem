@@ -1,0 +1,44 @@
+[
+  {
+    "id": "story-blue-chapter",
+    "eyebrow": "Bespoke case study",
+    "title": "A blue sapphire chosen for a new chapter",
+    "body": "The brief began with three words: calm, enduring and unmistakably blue. The centre stone was selected for a medium tone that remained lively indoors. A low hidden halo and tapered band kept the ring refined while allowing a future wedding band to sit comfortably beside it.",
+    "image": "https://images.pexels.com/photos/12875234/pexels-photo-12875234.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "steps": [
+      "Personal brief",
+      "Stone shortlist",
+      "CAD proportions",
+      "Craft and setting"
+    ],
+    "published": true
+  },
+  {
+    "id": "story-two-birthstones",
+    "eyebrow": "Story jewellery",
+    "title": "Two birthstones, one asymmetric ring",
+    "body": "A pink sapphire and a smaller diamond were arranged as a modern Toi et Moi composition. The final spacing was adjusted on hand so the pair felt connected without becoming symmetrical or formal.",
+    "image": "https://images.pexels.com/photos/17261921/pexels-photo-17261921.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "steps": [
+      "Meaning",
+      "Pairing",
+      "Orientation",
+      "Final polish"
+    ],
+    "published": true
+  },
+  {
+    "id": "story-star-collector",
+    "eyebrow": "Collector commission",
+    "title": "Building around a moving star",
+    "body": "The client wanted the star sapphire to remain the entire focus. A protective yellow-gold bezel, open back and substantial comfort shank were designed around the cabochon’s dome and the movement of its six-rayed star.",
+    "image": "https://images.pexels.com/photos/14934582/pexels-photo-14934582.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "steps": [
+      "Light test",
+      "Cabochon fit",
+      "Protective setting",
+      "Final inspection"
+    ],
+    "published": true
+  }
+]

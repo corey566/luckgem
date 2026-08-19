@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "cert-01",
+    "slug": "what-is-a-gemological-report",
+    "category": "Report basics",
+    "title": "What a gemological report actually tells you",
+    "eyebrow": "REPORT BASICS",
+    "summary": "A laboratory report records observations about a particular gemstone or jewellery item. It is best read as technical evidence attached to that item, not as a universal guarantee of value.",
+    "body": [
+      "A laboratory report records observations about a particular gemstone or jewellery item. It is best read as technical evidence attached to that item, not as a universal guarantee of value.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "A report belongs to one submitted item.",
+      "Identification, treatment and origin are separate questions.",
+      "The report number should remain attached to the stone record."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "Explore gemstones",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "cert-02",
+    "slug": "what-a-gem-report-does-not-tell-you",
+    "category": "Report basics",
+    "title": "What a gem report does not tell you",
+    "eyebrow": "REPORT BASICS",
+    "summary": "A report is not the same as a retail valuation, investment promise or guarantee that a stone will look beautiful to every buyer.",
+    "body": [
+      "A report is not the same as a retail valuation, investment promise or guarantee that a stone will look beautiful to every buyer.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Laboratory findings and commercial value are different.",
+      "Beauty and preference still require human judgement.",
+      "A report should not replace the seller's disclosure and invoice."
+    ],
+    "relatedPath": "/learn",
+    "relatedLabel": "Return to Learn",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "cert-03",
+    "slug": "how-to-read-a-report-number",
+    "category": "Report basics",
+    "title": "How to use a laboratory report number",
+    "eyebrow": "REPORT BASICS",
+    "summary": "The report number is the simplest bridge between the physical stone, the seller's record and the issuing laboratory's verification service.",
+    "body": [
+      "The report number is the simplest bridge between the physical stone, the seller's record and the issuing laboratory's verification service.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Copy the number exactly.",
+      "Use the issuing lab's official verification page.",
+      "Check the displayed item details against the stone you are buying."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Open laboratory directory",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "cert-04",
+    "slug": "verify-a-gem-report-online",
+    "category": "Report basics",
+    "title": "How to verify a gem report online",
+    "eyebrow": "REPORT BASICS",
+    "summary": "When a laboratory offers online verification, use that service before relying on a screenshot or forwarded PDF.",
+    "body": [
+      "When a laboratory offers online verification, use that service before relying on a screenshot or forwarded PDF.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Open the laboratory's own domain.",
+      "Enter the report number or scan the lab's QR code.",
+      "Compare species, weight, dimensions and report date."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Choose a laboratory",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "cert-05",
+    "slug": "match-a-stone-to-its-report",
+    "category": "Report basics",
+    "title": "How to match a gemstone to its report",
+    "eyebrow": "REPORT BASICS",
+    "summary": "A report is useful only when you can reasonably connect it to the stone in front of you. Measurements, weight, shape, photographs and inscriptions can all help.",
+    "body": [
+      "A report is useful only when you can reasonably connect it to the stone in front of you. Measurements, weight, shape, photographs and inscriptions can all help.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Compare dimensions and weight.",
+      "Check shape/cutting style and visible characteristics.",
+      "Keep report media attached to the exact CMS gemstone record."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "Browse documented stones",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "cert-06",
+    "slug": "paper-report-vs-digital-report",
+    "category": "Report basics",
+    "title": "Paper report, PDF and digital verification",
+    "eyebrow": "REPORT BASICS",
+    "summary": "Paper documents are convenient for handover, while a laboratory's online record can help confirm that the document number exists in the issuer's system.",
+    "body": [
+      "Paper documents are convenient for handover, while a laboratory's online record can help confirm that the document number exists in the issuer's system.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Do not rely on a photo alone.",
+      "Store the verification URL with the product record.",
+      "Keep a scan for customer convenience, not as the sole proof."
+    ],
+    "relatedPath": "/contact",
+    "relatedLabel": "Ask the studio",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 6
+  },
+  {
+    "id": "cert-07",
+    "slug": "loose-stone-vs-mounted-testing",
+    "category": "Report basics",
+    "title": "Loose stone versus mounted-jewellery testing",
+    "eyebrow": "REPORT BASICS",
+    "summary": "Some tests are easier or only possible when a gemstone is loose. A setting can obscure weight, measurements, inclusions or areas needed for analysis.",
+    "body": [
+      "Some tests are easier or only possible when a gemstone is loose. A setting can obscure weight, measurements, inclusions or areas needed for analysis.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Ask what the laboratory could test in the mounted state.",
+      "Avoid assuming a mounted estimate equals a loose-stone measurement.",
+      "Where important, test before permanent setting."
+    ],
+    "relatedPath": "/create",
+    "relatedLabel": "See the custom process",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 7
+  },
+  {
+    "id": "cert-08",
+    "slug": "lab-report-vs-jewellery-appraisal",
+    "category": "Report basics",
+    "title": "Laboratory report versus jewellery appraisal",
+    "eyebrow": "REPORT BASICS",
+    "summary": "A gemological report focuses on gem identification and related findings. An appraisal typically addresses value, replacement or insurance and may be prepared by a different professional.",
+    "body": [
+      "A gemological report focuses on gem identification and related findings. An appraisal typically addresses value, replacement or insurance and may be prepared by a different professional.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Identification and valuation are separate services.",
+      "Keep both documents if they serve different purposes.",
+      "Do not label an appraisal as a laboratory certificate."
+    ],
+    "relatedPath": "/aftercare",
+    "relatedLabel": "Ownership & aftercare",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 8
+  },
+  {
+    "id": "cert-09",
+    "slug": "heat-treatment-in-sapphire",
+    "category": "Treatment",
+    "title": "Heat treatment in sapphire",
+    "eyebrow": "TREATMENT",
+    "summary": "Heating is a commonly encountered treatment in corundum. The important customer question is not simply whether heat exists, but whether treatment is clearly disclosed for the actual stone.",
+    "body": [
+      "Heating is a commonly encountered treatment in corundum. The important customer question is not simply whether heat exists, but whether treatment is clearly disclosed for the actual stone.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Keep treatment wording beside the gemstone.",
+      "Use the lab report wording where available.",
+      "Do not describe a stone as unheated without appropriate evidence."
+    ],
+    "relatedPath": "/gemstones?query=sapphire",
+    "relatedLabel": "Explore sapphires",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 9
+  },
+  {
+    "id": "cert-10",
+    "slug": "what-unheated-means",
+    "category": "Treatment",
+    "title": "What 'unheated' should mean on LuckGem",
+    "eyebrow": "TREATMENT",
+    "summary": "An unheated claim should be treated as a documented statement about a specific stone, not a stylistic label applied because a sapphire looks natural.",
+    "body": [
+      "An unheated claim should be treated as a documented statement about a specific stone, not a stylistic label applied because a sapphire looks natural.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Do not infer treatment from appearance.",
+      "Attach the supporting report when one exists.",
+      "Keep seller wording and laboratory wording distinguishable."
+    ],
+    "relatedPath": "/learn",
+    "relatedLabel": "Learn about treatment",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 10
+  },
+  {
+    "id": "cert-11",
+    "slug": "diffusion-treatment-explained",
+    "category": "Treatment",
+    "title": "Diffusion treatment explained",
+    "eyebrow": "TREATMENT",
+    "summary": "Diffusion treatments alter colour-related characteristics near or within the gemstone and should not be folded into a generic 'heated' label when a laboratory reports something more specific.",
+    "body": [
+      "Diffusion treatments alter colour-related characteristics near or within the gemstone and should not be folded into a generic 'heated' label when a laboratory reports something more specific.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use precise disclosure language.",
+      "Keep the treatment attached to the stone record.",
+      "Ask the studio if the report wording is unclear."
+    ],
+    "relatedPath": "/contact",
+    "relatedLabel": "Ask about a report",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 11
+  },
+  {
+    "id": "cert-12",
+    "slug": "fracture-filling-and-clarity-enhancement",
+    "category": "Treatment",
+    "title": "Fracture filling and clarity enhancement",
+    "eyebrow": "TREATMENT",
+    "summary": "Some gemstones can be clarity-enhanced by filling surface-reaching fractures. Care requirements and disclosure can differ from an untreated stone.",
+    "body": [
+      "Some gemstones can be clarity-enhanced by filling surface-reaching fractures. Care requirements and disclosure can differ from an untreated stone.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Treatment may affect cleaning choices.",
+      "Do not hide enhancement inside marketing copy.",
+      "Carry treatment notes into aftercare instructions."
+    ],
+    "relatedPath": "/aftercare",
+    "relatedLabel": "Read aftercare guidance",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 12
+  },
+  {
+    "id": "cert-13",
+    "slug": "oiling-resin-and-emerald-care",
+    "category": "Treatment",
+    "title": "Oiling, resin and emerald-style clarity enhancement",
+    "eyebrow": "TREATMENT",
+    "summary": "Emeralds and some other stones may receive fissure-filling treatments. The level and material can matter to both disclosure and future care.",
+    "body": [
+      "Emeralds and some other stones may receive fissure-filling treatments. The level and material can matter to both disclosure and future care.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Keep the report's treatment description.",
+      "Avoid aggressive cleaning unless appropriate.",
+      "Tell the studio about existing treatments before repair or reset work."
+    ],
+    "relatedPath": "/aftercare",
+    "relatedLabel": "Care for treated gems",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 13
+  },
+  {
+    "id": "cert-14",
+    "slug": "irradiation-and-colour-treatment",
+    "category": "Treatment",
+    "title": "Irradiation and colour treatment",
+    "eyebrow": "TREATMENT",
+    "summary": "Irradiation can be used on some gem materials to alter colour. If relevant to the stone, it belongs in the technical disclosure rather than being omitted from a product story.",
+    "body": [
+      "Irradiation can be used on some gem materials to alter colour. If relevant to the stone, it belongs in the technical disclosure rather than being omitted from a product story.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Treatment disclosure travels with the stone.",
+      "Use laboratory language when available.",
+      "Do not generalize one treatment across an entire gem variety."
+    ],
+    "relatedPath": "/learn",
+    "relatedLabel": "Explore gemstone education",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 14
+  },
+  {
+    "id": "cert-15",
+    "slug": "coatings-and-surface-treatments",
+    "category": "Treatment",
+    "title": "Coatings and surface treatments",
+    "eyebrow": "TREATMENT",
+    "summary": "A surface treatment can create or modify visible colour and may require different care from a colour that is intrinsic to the material.",
+    "body": [
+      "A surface treatment can create or modify visible colour and may require different care from a colour that is intrinsic to the material.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Check for treatment-specific care.",
+      "Record coating disclosures in Admin.",
+      "Avoid polishing or repair methods that could damage a coating."
+    ],
+    "relatedPath": "/aftercare",
+    "relatedLabel": "See care guidance",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 15
+  },
+  {
+    "id": "cert-16",
+    "slug": "natural-synthetic-and-simulant",
+    "category": "Treatment",
+    "title": "Natural, synthetic and simulant are different terms",
+    "eyebrow": "TREATMENT",
+    "summary": "A synthetic gemstone has essentially the same material identity as its natural counterpart but a laboratory-created origin. A simulant imitates appearance while being a different material.",
+    "body": [
+      "A synthetic gemstone has essentially the same material identity as its natural counterpart but a laboratory-created origin. A simulant imitates appearance while being a different material.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use the correct identity term.",
+      "Do not use 'lab-grown' as a synonym for imitation.",
+      "Keep identification evidence with the exact item."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "Browse gemstone profiles",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 16
+  },
+  {
+    "id": "cert-17",
+    "slug": "treatment-disclosure-in-custom-quotes",
+    "category": "Treatment",
+    "title": "Treatment disclosure inside a custom quote",
+    "eyebrow": "TREATMENT",
+    "summary": "When LuckGem sources a stone for a custom piece, the quote and final specification should preserve the agreed treatment wording instead of reducing the stone to colour and carat alone.",
+    "body": [
+      "When LuckGem sources a stone for a custom piece, the quote and final specification should preserve the agreed treatment wording instead of reducing the stone to colour and carat alone.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Stone identity and treatment belong in the quote.",
+      "Any laboratory report should be referenced by number.",
+      "Changes to the selected stone require a refreshed specification."
+    ],
+    "relatedPath": "/create",
+    "relatedLabel": "Start a custom piece",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 17
+  },
+  {
+    "id": "cert-18",
+    "slug": "what-geographic-origin-opinion-means",
+    "category": "Origin",
+    "title": "What a geographic-origin opinion means",
+    "eyebrow": "ORIGIN",
+    "summary": "A laboratory origin conclusion is an expert opinion based on analytical evidence and reference data. It is different from a shipping address, seller story or visual guess.",
+    "body": [
+      "A laboratory origin conclusion is an expert opinion based on analytical evidence and reference data. It is different from a shipping address, seller story or visual guess.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Origin should be attributed to the laboratory when reported.",
+      "Do not infer country from colour alone.",
+      "Some stones may receive no definitive origin conclusion."
+    ],
+    "relatedPath": "/learn",
+    "relatedLabel": "Learn about origin",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 18
+  },
+  {
+    "id": "cert-19",
+    "slug": "ceylon-sri-lanka-origin-wording",
+    "category": "Origin",
+    "title": "Ceylon and Sri Lanka origin wording",
+    "eyebrow": "ORIGIN",
+    "summary": "Ceylon is the historic name often used commercially for Sri Lankan gemstones. On technical pages, LuckGem should keep the laboratory's actual geographic wording visible.",
+    "body": [
+      "Ceylon is the historic name often used commercially for Sri Lankan gemstones. On technical pages, LuckGem should keep the laboratory's actual geographic wording visible.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use 'Sri Lanka' when quoting a lab origin opinion.",
+      "Use 'Ceylon' as commercial/heritage context, not as unsupported proof.",
+      "Keep source story and lab opinion separate."
+    ],
+    "relatedPath": "/gemstones?query=Sri%20Lanka",
+    "relatedLabel": "Explore Sri Lankan stones",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 19
+  },
+  {
+    "id": "cert-20",
+    "slug": "origin-vs-provenance",
+    "category": "Origin",
+    "title": "Origin and provenance are not the same",
+    "eyebrow": "ORIGIN",
+    "summary": "Origin usually refers to a gemological geographic opinion. Provenance is the broader ownership, sourcing or historical story attached to an item.",
+    "body": [
+      "Origin usually refers to a gemological geographic opinion. Provenance is the broader ownership, sourcing or historical story attached to an item.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "A mine story is not automatically a lab origin result.",
+      "Ownership history is not a substitute for testing.",
+      "Both can be valuable when clearly labelled."
+    ],
+    "relatedPath": "/journeys",
+    "relatedLabel": "Explore Sri Lanka journeys",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 20
+  },
+  {
+    "id": "cert-21",
+    "slug": "how-labs-assess-origin",
+    "category": "Origin",
+    "title": "How laboratories approach origin work",
+    "eyebrow": "ORIGIN",
+    "summary": "Gem laboratories may combine microscopic observations, spectroscopy, chemistry and comparison with reference collections when considering geographic origin.",
+    "body": [
+      "Gem laboratories may combine microscopic observations, spectroscopy, chemistry and comparison with reference collections when considering geographic origin.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Origin work is evidence-based.",
+      "Reference datasets matter.",
+      "Different laboratories can express conclusions differently."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "See laboratory references",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 21
+  },
+  {
+    "id": "cert-22",
+    "slug": "why-origin-can-be-inconclusive",
+    "category": "Origin",
+    "title": "Why a laboratory may not give a country of origin",
+    "eyebrow": "ORIGIN",
+    "summary": "Natural deposits can share overlapping characteristics. A responsible report may therefore limit or withhold an origin conclusion when the evidence is not strong enough.",
+    "body": [
+      "Natural deposits can share overlapping characteristics. A responsible report may therefore limit or withhold an origin conclusion when the evidence is not strong enough.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "No conclusion is better than a guessed conclusion.",
+      "Ask what the report actually states.",
+      "Do not turn seller confidence into laboratory certainty."
+    ],
+    "relatedPath": "/contact",
+    "relatedLabel": "Ask the studio",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 22
+  },
+  {
+    "id": "cert-23",
+    "slug": "seller-stated-origin-vs-lab-origin",
+    "category": "Origin",
+    "title": "Seller-stated origin versus laboratory origin",
+    "eyebrow": "ORIGIN",
+    "summary": "LuckGem can record sourcing information from the trade while separately showing whether an independent laboratory has issued a geographic-origin opinion.",
+    "body": [
+      "LuckGem can record sourcing information from the trade while separately showing whether an independent laboratory has issued a geographic-origin opinion.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Label seller-stated information clearly.",
+      "Show the laboratory and report number when independent evidence exists.",
+      "Never merge the two fields into one ambiguous claim."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "See gemstone dossiers",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 23
+  },
+  {
+    "id": "cert-24",
+    "slug": "origin-wording-between-laboratories",
+    "category": "Origin",
+    "title": "Why origin wording can differ between laboratories",
+    "eyebrow": "ORIGIN",
+    "summary": "Laboratories use their own methods, reference collections, thresholds and report formats. Two reports may therefore phrase origin evidence differently.",
+    "body": [
+      "Laboratories use their own methods, reference collections, thresholds and report formats. Two reports may therefore phrase origin evidence differently.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Read the actual report wording.",
+      "Verify each report independently.",
+      "Do not imply every lab uses identical terminology."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Compare laboratory references",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 24
+  },
+  {
+    "id": "cert-25",
+    "slug": "colour-on-a-coloured-gem-report",
+    "category": "4Cs + 3",
+    "title": "Colour: the first C for coloured gemstones",
+    "eyebrow": "4CS + 3",
+    "summary": "Colour is often the most immediate visual characteristic of a coloured gemstone, but a report and a product page may describe it in different ways.",
+    "body": [
+      "Colour is often the most immediate visual characteristic of a coloured gemstone, but a report and a product page may describe it in different ways.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Keep commercial colour names separate from laboratory terminology.",
+      "Photographs vary with lighting and screens.",
+      "Compare the actual stone whenever possible."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "Explore by colour",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 25
+  },
+  {
+    "id": "cert-26",
+    "slug": "clarity-on-coloured-gemstones",
+    "category": "4Cs + 3",
+    "title": "Clarity: inclusions, character and durability",
+    "eyebrow": "4CS + 3",
+    "summary": "Clarity in coloured gemstones should be interpreted in the context of the gem material, not by automatically applying a diamond-style expectation.",
+    "body": [
+      "Clarity in coloured gemstones should be interpreted in the context of the gem material, not by automatically applying a diamond-style expectation.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Some inclusions are normal and informative.",
+      "Location can matter more than quantity.",
+      "Durability concerns deserve separate attention."
+    ],
+    "relatedPath": "/learn",
+    "relatedLabel": "Read gemstone guidance",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 26
+  },
+  {
+    "id": "cert-27",
+    "slug": "cut-and-proportions",
+    "category": "4Cs + 3",
+    "title": "Cut: shape is only the beginning",
+    "eyebrow": "4CS + 3",
+    "summary": "Cut includes more than the outline shape. Proportions, symmetry, windowing, extinction and the way colour faces up can all influence the finished appearance.",
+    "body": [
+      "Cut includes more than the outline shape. Proportions, symmetry, windowing, extinction and the way colour faces up can all influence the finished appearance.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Shape and cut style are different fields.",
+      "Dimensions help explain visual spread.",
+      "A custom setting should respect the actual stone proportions."
+    ],
+    "relatedPath": "/designs",
+    "relatedLabel": "See finished jewellery",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 27
+  },
+  {
+    "id": "cert-28",
+    "slug": "carat-weight-vs-visual-size",
+    "category": "4Cs + 3",
+    "title": "Carat weight versus visual size",
+    "eyebrow": "4CS + 3",
+    "summary": "Carat is a unit of weight. Two gemstones with the same carat weight can face up at different sizes because density and cut proportions vary.",
+    "body": [
+      "Carat is a unit of weight. Two gemstones with the same carat weight can face up at different sizes because density and cut proportions vary.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Always pair carat with dimensions where possible.",
+      "Do not promise millimetre size from weight alone.",
+      "Design settings around the actual stone."
+    ],
+    "relatedPath": "/create",
+    "relatedLabel": "Build around a stone",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 28
+  },
+  {
+    "id": "cert-29",
+    "slug": "treatment-as-the-fifth-question",
+    "category": "4Cs + 3",
+    "title": "Treatment: the fifth question LuckGem keeps visible",
+    "eyebrow": "4CS + 3",
+    "summary": "For coloured gemstones, treatment can be as commercially important as the traditional four Cs because it affects disclosure, comparison and sometimes care.",
+    "body": [
+      "For coloured gemstones, treatment can be as commercially important as the traditional four Cs because it affects disclosure, comparison and sometimes care.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Ask before purchase.",
+      "Keep treatment in product specs and quotes.",
+      "Verify report wording when available."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Understand reports",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 29
+  },
+  {
+    "id": "cert-30",
+    "slug": "origin-as-the-sixth-question",
+    "category": "4Cs + 3",
+    "title": "Origin: the sixth question",
+    "eyebrow": "4CS + 3",
+    "summary": "Origin can add context to a coloured gemstone, but it should be presented as documented information rather than a visual assumption.",
+    "body": [
+      "Origin can add context to a coloured gemstone, but it should be presented as documented information rather than a visual assumption.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Separate sourcing story from lab opinion.",
+      "Show the issuing laboratory.",
+      "Avoid unsupported country claims."
+    ],
+    "relatedPath": "/journeys",
+    "relatedLabel": "Explore Sri Lanka",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 30
+  },
+  {
+    "id": "cert-31",
+    "slug": "certification-as-the-seventh-question",
+    "category": "4Cs + 3",
+    "title": "Certification: the seventh question",
+    "eyebrow": "4CS + 3",
+    "summary": "Certification is really about traceable documentation: which laboratory, which report number, which item and which findings.",
+    "body": [
+      "Certification is really about traceable documentation: which laboratory, which report number, which item and which findings.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Name the issuer.",
+      "Link the verification page.",
+      "Attach the report to the exact product or gemstone record."
+    ],
+    "relatedPath": "/learn/certification",
+    "relatedLabel": "Open certification hub",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 31
+  },
+  {
+    "id": "cert-32",
+    "slug": "gic-gemmological-institute-of-colombo",
+    "category": "Laboratories",
+    "title": "GIC · Gemmological Institute of Colombo",
+    "eyebrow": "LABORATORIES",
+    "summary": "GIC is a Colombo-based gem-testing and certification reference used on LuckGem only when a relevant report or verification path exists for the item.",
+    "body": [
+      "GIC is a Colombo-based gem-testing and certification reference used on LuckGem only when a relevant report or verification path exists for the item.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use the official GIC verification service.",
+      "Do not imply LuckGem is GIC-certified as a business.",
+      "Show GIC beside a stone only when that stone's report belongs to GIC."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "View laboratory directory",
+    "labIds": [
+      "gic-colombo"
+    ],
+    "published": true,
+    "sortOrder": 32
+  },
+  {
+    "id": "cert-33",
+    "slug": "ggtl-sri-lanka",
+    "category": "Laboratories",
+    "title": "GGTL · Global Gem Testing Laboratory Sri Lanka",
+    "eyebrow": "LABORATORIES",
+    "summary": "GGTL is a Sri Lankan laboratory reference for gemstone and jewellery testing. LuckGem should link a GGTL report to the exact stone rather than use the lab mark as a generic trust badge.",
+    "body": [
+      "GGTL is a Sri Lankan laboratory reference for gemstone and jewellery testing. LuckGem should link a GGTL report to the exact stone rather than use the lab mark as a generic trust badge.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Verify through GGTL's official channel.",
+      "Keep the report number with the gemstone.",
+      "Use the independent-lab disclosure in the UI."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "View GGTL reference",
+    "labIds": [
+      "ggtl-sri-lanka"
+    ],
+    "published": true,
+    "sortOrder": 33
+  },
+  {
+    "id": "cert-34",
+    "slug": "gia-gemological-institute-of-america",
+    "category": "Laboratories",
+    "title": "GIA · Gemological Institute of America",
+    "eyebrow": "LABORATORIES",
+    "summary": "GIA provides gemological reports and report-verification services. On LuckGem, GIA should appear as the issuer of an individual report, not as a blanket endorsement.",
+    "body": [
+      "GIA provides gemological reports and report-verification services. On LuckGem, GIA should appear as the issuer of an individual report, not as a blanket endorsement.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use GIA Report Check for a GIA-issued report.",
+      "Keep treatment/origin wording exactly tied to the report.",
+      "Do not imply affiliation."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "View GIA reference",
+    "labIds": [
+      "gia"
+    ],
+    "published": true,
+    "sortOrder": 34
+  },
+  {
+    "id": "cert-35",
+    "slug": "gubelin-gem-lab",
+    "category": "Laboratories",
+    "title": "Gübelin Gem Lab",
+    "eyebrow": "LABORATORIES",
+    "summary": "Gübelin Gem Lab is an independent international laboratory focused on gemstone identity, authenticity, treatment and origin work.",
+    "body": [
+      "Gübelin Gem Lab is an independent international laboratory focused on gemstone identity, authenticity, treatment and origin work.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Link to document verification when applicable.",
+      "Keep the report with the exact gemstone.",
+      "Treat the laboratory as independent from LuckGem."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "View Gübelin reference",
+    "labIds": [
+      "gubelin"
+    ],
+    "published": true,
+    "sortOrder": 35
+  },
+  {
+    "id": "cert-36",
+    "slug": "ssef-swiss-gemmological-institute",
+    "category": "Laboratories",
+    "title": "SSEF · Swiss Gemmological Institute",
+    "eyebrow": "LABORATORIES",
+    "summary": "SSEF is a Swiss gemological laboratory and nonprofit foundation with report-verification services. LuckGem should use its mark only in the context of an actual SSEF report or laboratory reference.",
+    "body": [
+      "SSEF is a Swiss gemological laboratory and nonprofit foundation with report-verification services. LuckGem should use its mark only in the context of an actual SSEF report or laboratory reference.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Verify through MySSEF where applicable.",
+      "Keep the report type visible.",
+      "Do not imply every LuckGem stone is SSEF tested."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "View SSEF reference",
+    "labIds": [
+      "ssef"
+    ],
+    "published": true,
+    "sortOrder": 36
+  },
+  {
+    "id": "cert-37",
+    "slug": "grs-gemresearch-swisslab",
+    "category": "Laboratories",
+    "title": "GRS · GemResearch Swisslab",
+    "eyebrow": "LABORATORIES",
+    "summary": "GRS is an international coloured-gemstone research laboratory associated with authenticity, treatment and origin reporting.",
+    "body": [
+      "GRS is an international coloured-gemstone research laboratory associated with authenticity, treatment and origin reporting.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Verify on the official GRS service.",
+      "Show the report number.",
+      "Keep independent laboratory status clear."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "View GRS reference",
+    "labIds": [
+      "grs"
+    ],
+    "published": true,
+    "sortOrder": 37
+  },
+  {
+    "id": "cert-38",
+    "slug": "agl-american-gemological-laboratories",
+    "category": "Laboratories",
+    "title": "AGL · American Gemological Laboratories",
+    "eyebrow": "LABORATORIES",
+    "summary": "AGL is a coloured-stone laboratory known for identification, enhancement and origin-related reporting services.",
+    "body": [
+      "AGL is a coloured-stone laboratory known for identification, enhancement and origin-related reporting services.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use the official laboratory as the authority for its report.",
+      "Do not confuse AGL with similarly named laboratories.",
+      "Attach any AGL report to the exact item."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Open international lab references",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 38
+  },
+  {
+    "id": "cert-39",
+    "slug": "slg-scientific-laboratory-for-gemstones",
+    "category": "Laboratories",
+    "title": "S.L.G. · Scientific Laboratory for Gemstones",
+    "eyebrow": "LABORATORIES",
+    "summary": "The S.L.G. mark supplied for this site is treated as an external laboratory reference. Production use should keep the official report or website as the source of authority.",
+    "body": [
+      "The S.L.G. mark supplied for this site is treated as an external laboratory reference. Production use should keep the official report or website as the source of authority.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Do not infer a report from the presence of a logo.",
+      "Verify the issuer before publishing.",
+      "Keep trademarks visually separate from LuckGem branding."
+    ],
+    "relatedPath": "/contact",
+    "relatedLabel": "Ask about a report",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 39
+  },
+  {
+    "id": "cert-40",
+    "slug": "cgl-laboratory-reference",
+    "category": "Laboratories",
+    "title": "CGL laboratory reference",
+    "eyebrow": "LABORATORIES",
+    "summary": "The CGL mark supplied by the client can be displayed as a laboratory reference, while the exact issuer and report details should still be recorded on the individual gemstone.",
+    "body": [
+      "The CGL mark supplied by the client can be displayed as a laboratory reference, while the exact issuer and report details should still be recorded on the individual gemstone.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use the supplied transparent mark only as reference artwork.",
+      "Store report number and verification URL separately.",
+      "Avoid generic 'CGL certified' claims without a matching report."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "Browse gemstone records",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 40
+  },
+  {
+    "id": "cert-41",
+    "slug": "eg-lab-emteem",
+    "category": "Laboratories",
+    "title": "E G Lab · Emteem Gem Laboratory",
+    "eyebrow": "LABORATORIES",
+    "summary": "E G Lab is included in the client-supplied Sri Lankan laboratory references. LuckGem should use the mark as a navigation/reference asset and keep report-specific evidence on the stone record.",
+    "body": [
+      "E G Lab is included in the client-supplied Sri Lankan laboratory references. LuckGem should use the mark as a navigation/reference asset and keep report-specific evidence on the stone record.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Show the mark in the laboratory directory.",
+      "Do not attach it to unrelated products.",
+      "Add official verification details in Admin when available."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Open laboratory references",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 41
+  },
+  {
+    "id": "cert-42",
+    "slug": "lanka-gem-lab-lgl",
+    "category": "Laboratories",
+    "title": "LGL · Lanka Gem Lab",
+    "eyebrow": "LABORATORIES",
+    "summary": "Lanka Gem Lab is included in the supplied local laboratory marks. The website treats it as an external issuer/reference, separate from LuckGem.",
+    "body": [
+      "Lanka Gem Lab is included in the supplied local laboratory marks. The website treats it as an external issuer/reference, separate from LuckGem.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use the transparent mark in the directory.",
+      "Keep report details item-specific.",
+      "Link to the issuer when an official URL is configured."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Open local lab references",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 42
+  },
+  {
+    "id": "cert-43",
+    "slug": "guild-gem-lab-reference",
+    "category": "Laboratories",
+    "title": "GUILD laboratory reference",
+    "eyebrow": "LABORATORIES",
+    "summary": "GUILD is included in the client-supplied international reference material. The logo should support recognition, not imply a partnership or endorsement.",
+    "body": [
+      "GUILD is included in the client-supplied international reference material. The logo should support recognition, not imply a partnership or endorsement.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Use it in the international reference group.",
+      "Link only to a verified official source when configured.",
+      "Do not display a GUILD report badge on a stone without its actual report."
+    ],
+    "relatedPath": "/learn#laboratory-reports",
+    "relatedLabel": "Open international references",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 43
+  },
+  {
+    "id": "cert-44",
+    "slug": "industry-association-vs-gem-laboratory",
+    "category": "Laboratories",
+    "title": "Industry association versus gem laboratory",
+    "eyebrow": "LABORATORIES",
+    "summary": "Trade associations, regulators and gem laboratories can all appear in the jewellery ecosystem, but they do different jobs. The site should label them accurately.",
+    "body": [
+      "Trade associations, regulators and gem laboratories can all appear in the jewellery ecosystem, but they do different jobs. The site should label them accurately.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "A trade association is not automatically a report issuer.",
+      "A regulator is not the same as a private laboratory.",
+      "Use separate visual categories in the trust interface."
+    ],
+    "relatedPath": "/about",
+    "relatedLabel": "About LuckGem",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 44
+  },
+  {
+    "id": "cert-45",
+    "slug": "before-you-buy-a-certified-gemstone",
+    "category": "Buyer workflow",
+    "title": "Before you buy a gemstone with a report",
+    "eyebrow": "BUYER WORKFLOW",
+    "summary": "Treat the report as one part of due diligence: verify the document, inspect the stone, read treatment/origin wording and confirm that the commercial invoice matches the selected item.",
+    "body": [
+      "Treat the report as one part of due diligence: verify the document, inspect the stone, read treatment/origin wording and confirm that the commercial invoice matches the selected item.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Verify the report number.",
+      "Compare measurements and identity.",
+      "Confirm treatment and origin wording before payment."
+    ],
+    "relatedPath": "/gemstones",
+    "relatedLabel": "Browse gemstones",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 45
+  },
+  {
+    "id": "cert-46",
+    "slug": "before-you-approve-a-custom-stone",
+    "category": "Buyer workflow",
+    "title": "Before you approve a stone for custom jewellery",
+    "eyebrow": "BUYER WORKFLOW",
+    "summary": "A custom build should freeze the chosen stone's technical details before CAD and production begin, especially when the stone is one of one.",
+    "body": [
+      "A custom build should freeze the chosen stone's technical details before CAD and production begin, especially when the stone is one of one.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Confirm the exact stone ID.",
+      "Save the report number and dimensions.",
+      "Approve any treatment/origin wording in the quote."
+    ],
+    "relatedPath": "/create",
+    "relatedLabel": "Start a custom brief",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 46
+  },
+  {
+    "id": "cert-47",
+    "slug": "certificate-handoff-with-finished-jewellery",
+    "category": "Buyer workflow",
+    "title": "How certification should be handed over with finished jewellery",
+    "eyebrow": "BUYER WORKFLOW",
+    "summary": "When a finished piece uses a reported gemstone, the customer handover should preserve the laboratory document or verification details alongside the jewellery specification.",
+    "body": [
+      "When a finished piece uses a reported gemstone, the customer handover should preserve the laboratory document or verification details alongside the jewellery specification.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Keep report and jewellery references connected.",
+      "Provide digital verification where available.",
+      "Keep care and warranty documents separate."
+    ],
+    "relatedPath": "/aftercare",
+    "relatedLabel": "Read aftercare",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 47
+  },
+  {
+    "id": "cert-48",
+    "slug": "verify-before-paying-a-deposit",
+    "category": "Buyer workflow",
+    "title": "Verify a report before paying a custom deposit",
+    "eyebrow": "BUYER WORKFLOW",
+    "summary": "If a custom quotation depends on a particular reported gemstone, the customer should be able to review its report details before the deposit locks the stone into the project.",
+    "body": [
+      "If a custom quotation depends on a particular reported gemstone, the customer should be able to review its report details before the deposit locks the stone into the project.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Show the report number in the proposal.",
+      "Give the official verification link.",
+      "If the stone changes, update the proposal."
+    ],
+    "relatedPath": "/create",
+    "relatedLabel": "See quotation workflow",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 48
+  },
+  {
+    "id": "cert-49",
+    "slug": "when-to-request-independent-testing",
+    "category": "Buyer workflow",
+    "title": "When to request independent laboratory testing",
+    "eyebrow": "BUYER WORKFLOW",
+    "summary": "Independent testing can be useful when identity, treatment or geographic origin materially affects the buying decision and the existing documentation is insufficient.",
+    "body": [
+      "Independent testing can be useful when identity, treatment or geographic origin materially affects the buying decision and the existing documentation is insufficient.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "Ask what question you need the lab to answer.",
+      "Choose an appropriate laboratory/service.",
+      "Allow time for testing before final production."
+    ],
+    "relatedPath": "/contact",
+    "relatedLabel": "Discuss testing",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 49
+  },
+  {
+    "id": "cert-50",
+    "slug": "how-luckgem-links-reports-to-products",
+    "category": "Buyer workflow",
+    "title": "How LuckGem links reports to products and gemstones",
+    "eyebrow": "BUYER WORKFLOW",
+    "summary": "The LuckGem CMS stores the laboratory name, report number, verification URL and report image against the exact product or gemstone record so the evidence cannot drift onto another item.",
+    "body": [
+      "The LuckGem CMS stores the laboratory name, report number, verification URL and report image against the exact product or gemstone record so the evidence cannot drift onto another item.",
+      "LuckGem uses this topic as part of a traceable buying and documentation workflow: the wording shown to the customer should match the actual gemstone, jewellery reference and independent report evidence recorded in the CMS."
+    ],
+    "keyPoints": [
+      "One report belongs to one relevant record.",
+      "Admin owns the report fields.",
+      "Product pages surface verification only when those fields exist."
+    ],
+    "relatedPath": "/designs",
+    "relatedLabel": "Explore jewellery",
+    "labIds": [],
+    "published": true,
+    "sortOrder": 50
+  }
+]

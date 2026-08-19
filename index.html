@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2f2ef" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="LuckGem Boutique — Ceylon gemstones, bespoke jewellery and private Sri Lankan gem journeys." />
+    <title>LuckGem Boutique</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/luckgem-icon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/brand/luckgem-icon-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/luckgem-icon-180.png" />
+    <style>
+      html,body,#root{min-height:100%;margin:0;background:#14110d}
+      .html-loader{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden;background:#15110d;color:#fff;z-index:9999;font-family:Arial,sans-serif}
+      .html-loader__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;filter:saturate(.75) contrast(.94) brightness(.72);transform:scale(1.02)}
+      .html-loader__veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,6,.24),rgba(10,8,6,.48)),radial-gradient(circle at 50% 46%,rgba(205,166,93,.12),transparent 34%)}
+      .html-loader__inner{position:relative;z-index:2;width:min(620px,86vw);text-align:center;padding:28px}
+      .html-loader__logo{display:block;width:min(430px,78vw);height:auto;margin:0 auto 28px;filter:drop-shadow(0 8px 26px rgba(0,0,0,.34));animation:lg-breathe 3.8s cubic-bezier(.45,0,.2,1) infinite}
+      .html-loader__kicker{display:block;font-size:10px;letter-spacing:.28em;color:rgba(255,245,220,.72);text-transform:uppercase}
+      .html-loader__line{width:min(310px,70%);height:1px;margin:22px auto 0;background:rgba(255,234,188,.16);overflow:hidden}
+      .html-loader__line i{display:block;width:40%;height:100%;background:linear-gradient(90deg,transparent,#d8b066,transparent);animation:lgload 2.4s cubic-bezier(.65,0,.35,1) infinite}
+      @keyframes lgload{0%{transform:translateX(-130%);opacity:.25}45%{opacity:1}100%{transform:translateX(350%);opacity:.25}}
+      @keyframes lg-breathe{0%,100%{opacity:.58;transform:scale(.985);filter:blur(.18px) drop-shadow(0 8px 26px rgba(0,0,0,.34))}50%{opacity:1;transform:scale(1.012);filter:blur(0) drop-shadow(0 12px 30px rgba(0,0,0,.38))}}
+      @media(max-width:720px){.html-loader__logo{width:min(330px,82vw)}.html-loader__kicker{font-size:9px;letter-spacing:.22em}.html-loader__video{object-position:center center}}
+      @media(prefers-reduced-motion:reduce){.html-loader__video{display:none}.html-loader{background:#17130f}.html-loader__logo,.html-loader__line i{animation:none;opacity:1}.html-loader__line i{width:100%;background:#b88b45}}
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="html-loader" aria-label="Opening LuckGem">
+        <video class="html-loader__video" autoplay muted loop playsinline preload="auto" poster="/assets/loader/loader-poster.jpg">
+          <source src="/assets/loader/loader-bootstrap.mp4" type="video/mp4" />
+        </video>
+        <div class="html-loader__veil"></div>
+        <div class="html-loader__inner">
+          <img class="html-loader__logo" src="/assets/brand/luckgem-wordmark.webp" alt="LuckGem" />
+          <span class="html-loader__kicker">Natural stones · private jewellery · Sri Lanka</span>
+          <div class="html-loader__line"><i></i></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
